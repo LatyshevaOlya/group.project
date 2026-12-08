@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b1a">
+  <title>ТИШЕ — интерактивный брендбук автокинотеатра</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brandmark" href="#home" aria-label="ТИШЕ — на главную"><span class="brandmark-icon">Т</span><span>ТИШЕ<span class="brandmark-dot">.</span></span></a>
+    <nav aria-label="Основная навигация">
+      <a href="#brief">Бренд</a><a href="#color">Цвет</a><a href="#type">Типографика</a><a href="#application">Применение</a><a href="#final">Итог</a>
+    </nav>
+    <button class="button button-small button-outline" id="resetBtn" type="button">Сбросить</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> ИНТЕРАКТИВНЫЙ БРЕНДБУК · 2026</p>
+        <h1>Кино.<br><em>Природа.</em><br>Своя атмосфера.</h1>
+        <p class="hero-lead">ТИШЕ — автокинотеатр под открытым небом. Вы выбираете фильм, устраиваетесь в машине, а вокруг — только вечер, звёзды и большой экран.</p>
+        <a class="button button-light" href="#brief">Настроить бренд <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-art" aria-label="Иллюстрация автомобиля перед киноэкраном на природе">
+        <div class="moon"></div><div class="stars">✦　·　✧　　 ·　✦</div>
+        <div class="screen"><span>ТИШЕ</span><small>СЕАНС НАЧИНАЕТСЯ</small></div>
+        <div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="car"><div class="car-window"></div><div class="wheel wheel-one"></div><div class="wheel wheel-two"></div></div>
+        <div class="art-caption">OPEN AIR CINEMA / 01</div>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <div><span class="strip-number">01</span><strong>Не просто кино</strong><small>маленькое путешествие на один вечер</small></div>
+      <div><span class="strip-number">02</span><strong>Своя территория</strong><small>комфортный просмотр из автомобиля</small></div>
+      <div><span class="strip-number">03</span><strong>Большой экран</strong><small>природа становится частью фильма</small></div>
+    </section>
+
+    <section class="section editor-section" id="brief">
+      <div class="section-heading"><div><p class="eyebrow">01 / БРИФ И ИДЕЯ</p><h2>Сначала — <em>настроение.</em></h2></div><p class="section-note">Измените название и слоган — они сразу появятся во всех примерах ниже.</p></div>
+      <div class="brief-grid">
+        <div class="form-panel">
+          <label for="brandName">Название бренда <span>*</span></label>
+          <input id="brandName" maxlength="32" required>
+          <label for="brandSlogan">Слоган <span>*</span></label>
+          <input id="brandSlogan" maxlength="70" required>
+          <label for="audience">Целевая аудитория</label>
+          <textarea id="audience" rows="2"></textarea>
+          <label for="goal">Цель бренда</label>
+          <textarea id="goal" rows="2"></textarea>
+          <label for="character">Характер бренда</label>
+          <input id="character" maxlength="90">
+          <p class="field-hint">Поля со звёздочкой обязательны для итогового брендбука.</p>
+          <p class="validation" id="briefError" role="status" aria-live="polite"></p>
+        </div>
+        <aside class="brief-preview">
+          <span class="preview-kicker">НАШЕ ОБЕЩАНИЕ</span>
+          <div class="preview-monogram">Т.</div>
+          <h3 data-bind="name">ТИШЕ</h3>
+          <p data-bind="slogan">Твой вечер. Твой фильм. Твоя природа.</p>
+          <div class="preview-rule"></div>
+          <p class="small-copy">Мы создаём место, где привычный поход в кино превращается в личное приключение — без спешки, под открытым небом.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section color-section" id="color">
+      <div class="section-heading"><div><p class="eyebrow">02 / ЦВЕТОВАЯ СИСТЕМА</p><h2>Цвет задаёт <em>тон.</em></h2></div><p class="section-note">Три палитры передают разные стороны одного бренда. Выберите ту, которая точнее отражает вашу атмосферу.</p></div>
+      <div class="palette-grid" id="paletteChoices" role="group" aria-label="Выбор цветовой палитры">
+        <button class="palette-card" data-palette="forest" type="button"><span class="palette-swatches"><i></i><i></i><i></i><i></i></span><strong>Лесная ночь</strong><small>Глубина · тишина · природа</small></button>
+        <button class="palette-card" data-palette="sunset" type="button"><span class="palette-swatches"><i></i><i></i><i></i><i></i></span><strong>Тёплый закат</strong><small>Уют · тепло · ожидание</small></button>
+        <button class="palette-card" data-palette="starlight" type="button"><span class="palette-swatches"><i></i><i></i><i></i><i></i></span><strong>Звёздный свет</strong><small>Контраст · воздух · магия</small></button>
+      </div>
+      <div class="color-demo" id="colorDemo">
+        <div><span class="demo-label">ОБРАЗЕЦ ФОНА</span><h3>Вечер начинается здесь</h3><p>Оставьте городские заботы позади.</p><button type="button" class="demo-button">Выбрать сеанс</button></div>
+        <div class="color-values" id="colorValues"></div>
+      </div>
+    </section>
+
+    <section class="section type-section" id="type">
+      <div class="section-heading"><div><p class="eyebrow">03 / ТИПОГРАФИКА</p><h2>Голос бренда — <em>в буквах.</em></h2></div><p class="section-note">Заголовки звучат уверенно и кинематографично, основной текст остаётся простым и дружелюбным.</p></div>
+      <div class="type-grid">
+        <div class="form-panel">
+          <label for="fontChoice">Шрифт макетов</label>
+          <select id="fontChoice"><option value="manrope">Manrope — современный и дружелюбный</option><option value="oswald">Oswald — выразительный и кинематографичный</option></select>
+          <label for="previewText">Текст для пробы</label>
+          <textarea id="previewText" rows="3" maxlength="160"></textarea>
+          <div class="range-label"><label for="fontSize">Размер текста</label><output id="fontSizeOutput">42 px</output></div>
+          <input id="fontSize" type="range" min="24" max="64" value="42">
+          <div class="range-label"><label for="fontWeight">Насыщенность</label><output id="fontWeightOutput">700</output></div>
+          <input id="fontWeight" type="range" min="400" max="800" step="100" value="700">
+        </div>
+        <div class="type-specimen" id="typeSpecimen"><span>ТИПОГРАФИЧЕСКИЙ ОБРАЗЕЦ</span><p id="typeSample">Ночь создана для историй.</p><small>АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ</small><div class="type-meta"><b>Заголовок / 42 px</b><b>Кириллица поддерживается</b></div></div>
+      </div>
+    </section>
+
+    <section class="section application-section" id="application">
+      <div class="section-heading"><div><p class="eyebrow">04 / ФИРМЕННОЕ ПРИМЕНЕНИЕ</p><h2>Бренд выходит <em>в мир.</em></h2></div><p class="section-note">Два носителя показывают, как визуальная система работает в разных форматах.</p></div>
+      <div class="layout-toolbar"><span>КОМПОЗИЦИЯ МАКЕТОВ</span><div class="segmented" role="group" aria-label="Выбор композиции"><button type="button" data-layout="classic" class="active">01 / Классика</button><button type="button" data-layout="bold">02 / Акцент</button></div></div>
+      <div class="mockups" id="mockups">
+        <article class="poster mockup">
+          <div class="poster-top"><span class="mockup-brand" data-bind="name">ТИШЕ</span><span>OPEN AIR CINEMA</span></div>
+          <div class="poster-center"><span class="poster-overline">КИНО ПОД ОТКРЫТЫМ НЕБОМ</span><h3 data-bind="name">ТИШЕ</h3><p data-bind="slogan">Твой вечер. Твой фильм. Твоя природа.</p><div class="poster-graphic"><div class="poster-moon"></div><div class="poster-screen">YOUR<br>PRIVATE<br>CINEMA</div><div class="poster-car">▰</div></div></div>
+          <div class="poster-bottom"><span>БОЛЬШОЙ ЭКРАН · СВОЯ МАШИНА</span><b>01 / 02</b></div>
+        </article>
+        <article class="social-card mockup">
+          <div class="social-image"><span class="social-tag">ВЕЧЕР ВНЕ ГОРОДА</span><div class="social-moon"></div><div class="social-horizon"></div><div class="social-car">▰</div><div class="social-stars">✦　✧　·　✦</div></div>
+          <div class="social-content"><span class="social-label">ТИШЕ ПРЕДСТАВЛЯЕТ</span><h3 data-bind="name">ТИШЕ</h3><p data-bind="slogan">Твой вечер. Твой фильм. Твоя природа.</p><div class="social-footer"><span>ЛИСТАЙ К ВЕЧЕРУ МЕЧТЫ</span><b>↗</b></div></div>
+        </article>
+      </div>
+      <p class="mockup-note">Учебные макеты. Перед реальным использованием замените демонстрационные сведения о сеансах на актуальные данные.</p>
+    </section>
+
+    <section class="section final-section" id="final">
+      <div class="section-heading"><div><p class="eyebrow">05 / ИТОГОВЫЙ БРЕНДБУК</p><h2>Всё важное — <em>в одном месте.</em></h2></div><p class="section-note">Проверьте итоговые настройки и подготовьте брендбук к сохранению в PDF.</p></div>
+      <div class="final-actions"><p id="finalStatus" role="status" aria-live="polite">Демонстрационный бренд готов к настройке.</p><button class="button button-dark" id="printBtn" type="button">Печать / сохранить PDF ↗</button></div>
+      <div class="final-document" id="finalDocument">
+        <div class="document-header"><span>ТИШЕ<span class="brandmark-dot">.</span> / BRAND GUIDELINES</span><span>2026 · 01—05</span></div>
+        <div class="document-cover"><div><span class="doc-eyebrow">OPEN AIR CINEMA</span><h2 data-bind="name">ТИШЕ</h2><p data-bind="slogan">Твой вечер. Твой фильм. Твоя природа.</p></div><div class="doc-cover-art">✦<span>◒</span>▰</div></div>
+        <div class="document-columns">
+          <section><span class="doc-number">01 / БРЕНД</span><h3>Идея и аудитория</h3><p><b>Аудитория</b><br><span id="sumAudience"></span></p><p><b>Цель</b><br><span id="sumGoal"></span></p><p><b>Характер</b><br><span id="sumCharacter"></span></p></section>
+          <section><span class="doc-number">02 / ВИЗУАЛЬНАЯ СИСТЕМА</span><h3>Цвет и типографика</h3><p><b>Палитра:</b> <span id="sumPalette"></span></p><div class="summary-swatches" id="summarySwatches"></div><p><b>Шрифт:</b> <span id="sumFont"></span></p><p><b>Размер:</b> <span id="sumSize"></span> px · <b>Насыщенность:</b> <span id="sumWeight"></span></p></section>
+        </div>
+        <div class="document-mockups"><h3>03 / Применение фирменного стиля</h3><div class="document-mockup-grid"><div class="mini-poster"><span data-bind="name">ТИШЕ</span><b data-bind="slogan">Твой вечер. Твой фильм. Твоя природа.</b><i>OPEN AIR CINEMA</i></div><div class="mini-social"><span data-bind="name">ТИШЕ</span><b data-bind="slogan">Твой вечер. Твой фильм. Твоя природа.</b><i>ВЕЧЕР ВНЕ ГОРОДА</i></div></div><p class="doc-layout">Выбранная композиция: <b id="sumLayout">Классика</b></p></div>
+        <div class="document-footer"><span>ТИШЕ — кино, которое ближе к природе.</span><span>BRAND BOOK / 2026</span></div>
+      </div>
+      <p class="privacy-note"><strong>О сохранении:</strong> черновик хранится только в localStorage этого браузера. Сайт не отправляет ваши настройки на сервер; ссылка на сайт не переносит изменения другим людям. PDF сохраняется вами через диалог печати браузера.</p>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brandmark" href="#home"><span class="brandmark-icon">Т</span><span>ТИШЕ<span class="brandmark-dot">.</span></span></a><p>Учебный проект · интерактивный брендбук автокинотеатра</p><span>СОЗДАНО С КОМАНДОЙ</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
